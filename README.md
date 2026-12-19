@@ -1,93 +1,137 @@
 # AI-Powered 6G Network Performance Predictor
 
-An AI/ML project exploring wireless network performance prediction through machine learning and 6G-inspired network simulations.
+An independent AI/ML project exploring wireless network performance analysis and latency prediction using Python, Machine Learning, and 6G-inspired network simulations.
 
-## About the Project
+## Overview
 
-This project explores how Machine Learning can be applied to wireless network performance analysis, particularly latency prediction.
+Future wireless communication networks are expected to support massive connectivity, low latency, and intelligent network management.
 
-The goal is to develop a model that predicts network latency using parameters such as distance, bandwidth, signal strength, connected users, and interference.
+This project explores how Machine Learning can help analyze network conditions and predict network latency based on different wireless network parameters.
 
-**Note:** The initial dataset is synthetically generated for educational and experimental purposes. It does not represent measured real-world 6G network data.
+The initial implementation uses a synthetically generated dataset. Future development will explore more realistic wireless communication simulations and NVIDIA technologies.
 
-## Objectives
+## Project Objectives
 
-- Explore wireless network performance parameters.
-- Generate and analyze synthetic network data.
-- Understand relationships between network conditions and latency.
+- Understand wireless network performance parameters.
+- Generate and analyze network simulation data.
+- Investigate relationships between network conditions and latency.
 - Develop machine learning models for latency prediction.
+- Evaluate and compare regression algorithms.
 - Explore NVIDIA technologies relevant to AI-native wireless communications.
 
 ## Technology Stack
 
-- Python
-- NumPy
-- Pandas
-- Matplotlib
-- Seaborn
-- Scikit-learn (planned)
+| Technology | Purpose |
+|---|---|
+| Python | Programming language |
+| NumPy | Numerical computations |
+| Pandas | Data processing |
+| Matplotlib | Data visualization |
+| Seaborn | Statistical visualization |
+| Scikit-learn | Machine Learning (planned) |
+| Kaggle | Notebook development environment |
+| GitHub | Version control and documentation |
 
 ## Dataset Description
 
-The initial dataset contains 3,000 simulated observations.
+The initial dataset contains 3,000 synthetically generated network observations.
+
+### Input Features
 
 | Feature | Description |
 |---|---|
-| distance_km | Distance between device and tower |
+| distance_km | Distance between the device and network tower |
 | connected_users | Number of connected devices |
-| bandwidth_mhz | Available bandwidth |
+| bandwidth_mhz | Available network bandwidth |
 | signal_strength_dbm | Received signal strength |
 | interference_level | Simulated interference score |
-| latency_ms | Simulated network latency (target) |
 
-## Project Progress
+### Prediction Target
 
-### Day 1 — Data Generation and Exploratory Data Analysis
+`latency_ms` — Simulated network latency measured in milliseconds.
+
+**Dataset Disclaimer:** The current dataset is synthetically generated using illustrative mathematical formulas. It is not measured 6G network data and does not represent a validated physical model of a real wireless network.
+
+## Project Development Progress
+
+### Day 1 — Dataset Generation and Exploratory Data Analysis
+
+Completed:
 
 - Generated 3,000 synthetic network observations.
-- Created a Pandas DataFrame.
-- Inspected data types and dataset dimensions.
-- Checked missing values and duplicates.
-- Calculated statistical summaries.
-- Visualized latency distribution.
-- Analyzed network parameter relationships.
+- Created a structured dataset using Pandas.
+- Inspected dataset dimensions and data types.
+- Checked missing values and duplicate records.
+- Calculated descriptive statistics.
+- Analyzed latency distribution.
+- Visualized relationships between connected users and latency.
+- Created a correlation heatmap.
 
-### Upcoming Work
+### Upcoming Development
 
-- Linear Regression model.
-- Model training and testing.
-- Performance evaluation.
-- Random Forest comparison.
-- Interactive prediction dashboard.
-- NVIDIA Sionna exploration.
+**Day 2 — Machine Learning Fundamentals**
+- Supervised learning and regression.
+- Feature selection and target variables.
+- Training and testing datasets.
+- Linear Regression.
 
-## Project Structure
+**Day 3 — Model Development**
+- Model training using Scikit-learn.
+- Latency predictions.
+- MAE, MSE, RMSE and R² evaluation.
+
+**Day 4 — Model Improvement**
+- Random Forest Regression.
+- Model comparison.
+- Feature importance.
+- Overfitting and underfitting.
+
+**Day 5 — Interactive Application**
+- Build a Streamlit dashboard.
+- Accept network parameters as inputs.
+- Display predicted latency.
+- Visualize prediction results.
+
+**Day 6 — NVIDIA Technology Exploration**
+- Explore NVIDIA Sionna.
+- Understand wireless communication simulation.
+- Investigate more realistic network data generation.
+
+**Day 7 — Documentation and Publishing**
+- Finalize project documentation.
+- Organize GitHub repository.
+- Publish the Kaggle notebook.
+- Prepare a project demonstration.
+
+## Repository Structure
 
 ```text
 6G-Network-Performance-Predictor/
 │
 ├── AI-Powered-6G-Network-Performance-Predictor.ipynb
-├── 6g_network_dataset.csv
 ├── README.md
-└── LICENSE
+├── LICENSE
+│
+└── (Additional files will be added during development)
 ```
 
-## NVIDIA Technology Exploration
+## NVIDIA Resources
 
-This project is inspired by the NVIDIA 6G Developer Program.
+This project is independently developed and inspired by topics explored through the NVIDIA 6G Developer Program.
 
-Resources:
 - [NVIDIA 6G Developer Program](https://developer.nvidia.com/6g-program)
-- [NVIDIA Sionna](https://nvlabs.github.io/sionna/)
-
-## Disclaimer
-
-This is an independent educational project inspired by 6G technologies. It is not an official NVIDIA project, endorsement, or collaboration.
+- [NVIDIA Sionna Documentation](https://nvlabs.github.io/sionna/)
 
 ## Author
 
-Deepthi Kolipaka
+**Deepthi Kolipaka**
+
+B.Tech — Computer Science and Engineering (AI & ML)
+
+## Disclaimer
+
+This is an independent educational and research-oriented project. It is not an official NVIDIA project and is not endorsed, sponsored, or developed in collaboration with NVIDIA.
 
 ## License
 
-MIT License (if a LICENSE file is included).
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
