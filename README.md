@@ -28,23 +28,23 @@ The initial implementation uses a synthetically generated dataset. Future develo
 | Pandas | Data processing |
 | Matplotlib | Data visualization |
 | Seaborn | Statistical visualization |
-| Scikit-learn | Machine Learning (planned) |
+| Scikit-learn | Machine Learning |
 | Kaggle | Notebook development environment |
 | GitHub | Version control and documentation |
 
 ## Dataset Description
 
-The initial dataset contains 3,000 synthetically generated network observations.
+The initial dataset contains **3,000 synthetically generated network observations**.
 
 ### Input Features
 
 | Feature | Description |
 |---|---|
-| distance_km | Distance between the device and network tower |
-| connected_users | Number of connected devices |
-| bandwidth_mhz | Available network bandwidth |
-| signal_strength_dbm | Received signal strength |
-| interference_level | Simulated interference score |
+| `distance_km` | Distance between the device and network tower |
+| `connected_users` | Number of connected devices |
+| `bandwidth_mhz` | Available network bandwidth |
+| `signal_strength_dbm` | Simulated received signal strength |
+| `interference_level` | Simulated interference score |
 
 ### Prediction Target
 
@@ -56,7 +56,7 @@ The initial dataset contains 3,000 synthetically generated network observations.
 
 ### Day 1 — Dataset Generation and Exploratory Data Analysis
 
-Completed:
+**Completed:**
 
 - Generated 3,000 synthetic network observations.
 - Created a structured dataset using Pandas.
@@ -66,41 +66,71 @@ Completed:
 - Analyzed latency distribution.
 - Visualized relationships between connected users and latency.
 - Created a correlation heatmap.
+- Exported the dataset as a CSV file.
 
-### Upcoming Development
+### Day 2 — Machine Learning Fundamentals and Linear Regression
 
-**Day 2 — Machine Learning Fundamentals**
-- Supervised learning and regression.
-- Feature selection and target variables.
-- Training and testing datasets.
-- Linear Regression.
+**Completed:**
 
-**Day 3 — Model Development**
-- Model training using Scikit-learn.
-- Latency predictions.
-- MAE, MSE, RMSE and R² evaluation.
+- Explored supervised learning and regression.
+- Selected input features and prediction target.
+- Split the dataset into training and testing sets.
+- Implemented a Linear Regression model using Scikit-learn.
+- Trained the model and generated latency predictions.
+- Evaluated performance using MAE, MSE, RMSE, and R².
+- Visualized actual versus predicted latency.
 
-**Day 4 — Model Improvement**
-- Random Forest Regression.
-- Model comparison.
-- Feature importance.
-- Overfitting and underfitting.
+### Day 3 — Random Forest Regression and Model Comparison
 
-**Day 5 — Interactive Application**
+**Completed:**
+
+- Implemented a Random Forest Regressor.
+- Trained the model using the synthetic dataset.
+- Generated predictions on the test dataset.
+- Evaluated model performance.
+- Compared Random Forest with Linear Regression.
+
+### Model Performance Comparison
+
+| Metric | Linear Regression | Random Forest |
+|---|---:|---:|
+| MAE | 47.47 ms | 2.90 ms |
+| MSE | 4152.73 | 13.75 |
+| RMSE | 64.44 ms | 3.71 ms |
+| R² Score | 0.5098 | 0.9984 |
+
+**Observation:** Random Forest achieved better performance than Linear Regression on the synthetic test dataset.
+
+**Important Limitation:** The dataset uses mathematically generated latency values. The high Random Forest score indicates that the model learned patterns in this synthetic dataset; it does not establish real-world 6G network prediction accuracy.
+
+## Upcoming Development
+
+### Day 4 — Model Improvement and Validation
+
+- Analyze feature importance.
+- Investigate overfitting and underfitting.
+- Compare training and testing performance.
+- Explore model validation techniques.
+
+### Day 5 — Interactive Application
+
 - Build a Streamlit dashboard.
-- Accept network parameters as inputs.
+- Accept network parameters as user inputs.
 - Display predicted latency.
 - Visualize prediction results.
 
-**Day 6 — NVIDIA Technology Exploration**
+### Day 6 — NVIDIA Technology Exploration
+
 - Explore NVIDIA Sionna.
 - Understand wireless communication simulation.
 - Investigate more realistic network data generation.
+- Explore potential applications in AI-native wireless communications.
 
-**Day 7 — Documentation and Publishing**
+### Day 7 — Documentation and Publishing
+
 - Finalize project documentation.
-- Organize GitHub repository.
-- Publish the Kaggle notebook.
+- Organize the GitHub repository.
+- Publish the updated Kaggle notebook.
 - Prepare a project demonstration.
 
 ## Repository Structure
@@ -112,14 +142,14 @@ Completed:
 ├── README.md
 ├── LICENSE
 │
-└── (Additional files will be added during development)
+└── Additional files (planned)
 ```
 
 ## NVIDIA Resources
 
 This project is independently developed and inspired by topics explored through the NVIDIA 6G Developer Program.
 
-- [NVIDIA 6G Developer Program](https://developer.nvidia.com/6g-program)
+- [NVIDIA 6G Developer Program](https://developer.nvidia.com/)
 - [NVIDIA Sionna Documentation](https://nvlabs.github.io/sionna/)
 
 ## Author
@@ -131,6 +161,8 @@ B.Tech — Computer Science and Engineering (AI & ML)
 ## Disclaimer
 
 This is an independent educational and research-oriented project. It is not an official NVIDIA project and is not endorsed, sponsored, or developed in collaboration with NVIDIA.
+
+The current implementation uses synthetic data for experimentation and learning. Its results should not be interpreted as validated real-world 6G network performance.
 
 ## License
 
